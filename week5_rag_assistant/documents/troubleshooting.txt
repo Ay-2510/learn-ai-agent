@@ -1,0 +1,24 @@
+
+MMS SQL CONNECTION TROUBLESHOOTING
+
+If the MMS application cannot connect
+to SQL Server, perform these checks:
+
+1. Verify that SQL Server is running.
+2. Verify the SQL Server hostname.
+3. Check that the database exists.
+4. Validate database credentials.
+5. Verify environment variables.
+6. Check network connectivity.
+7. Verify firewall rules.
+8. Confirm that the SQL Server
+   TCP/IP connection is enabled.
+
+A connection failure can occur when
+the SQL Server is unavailable,
+credentials are incorrect, or
+network access is blocked.
+
+The application administrator's
+personal phone number is not
+maintained in this document.

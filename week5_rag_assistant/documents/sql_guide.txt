@@ -1,0 +1,28 @@
+
+MMS SQL CONNECTION GUIDE
+
+MMS is a web application that connects to
+Microsoft SQL Server.
+
+The application uses environment variables
+to obtain database credentials.
+
+The SQL database username and password
+are configured through deployment pipeline
+variables.
+
+Credentials should never be hardcoded
+in application source code.
+
+The application reads the environment
+variables during runtime.
+
+The database connection requires:
+1. SQL Server hostname.
+2. Database name.
+3. Database username.
+4. Database password.
+5. Network connectivity.
+
+The application uses the cfMMS datasource
+for its ColdFusion database connection.

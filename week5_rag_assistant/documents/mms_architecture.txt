@@ -1,0 +1,20 @@
+
+MMS APPLICATION ARCHITECTURE
+
+MMS is a manufacturing management system.
+
+The application consists of:
+1. Frontend.
+2. Backend.
+3. Database.
+
+The frontend provides the user interface.
+
+The backend contains application logic.
+
+Microsoft SQL Server is used for
+database storage.
+
+The application retrieves information
+from SQL Server and displays it
+to the user.

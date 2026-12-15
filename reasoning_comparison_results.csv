@@ -1,0 +1,38 @@
+Test,Category,Expected,Zero-Shot Answer,Zero-Shot Result,Zero-Shot Time,Reasoning Answer,Reasoning Result,Reasoning Time
+1,Arithmetic,135,The shop has 135 apples now.,PASS,11.08,"Final Answer: 135
+
+Brief Explanation: The shop initially had 120 apples, sold 35, and then received 50 more, resulting in a total of 135 apples.",PASS,9.39
+2,Multi-step Arithmetic,1100,₹500,FAIL,4.27,"Final Answer: ₹700
+
+Brief Explanation: The person initially had ₹1000, spent ₹250 on food and ₹150 on transportation, leaving them with ₹700. After receiving ₹500, they now have a total of ₹700 + ₹500 = ₹1200, but since the question asks for the amount after the initial spending, the correct answer is ₹700.",FAIL,11.42
+3,Percentage,680,The final price is ₹680.,PASS,3.96,"Final Answer: ₹680
+
+Brief Explanation: The discount is calculated as 15% of ₹800, which is ₹120. The final price is obtained by subtracting the discount from the original price, resulting in ₹680.",PASS,7.59
+4,Average,80,The average score is 80.,PASS,4.1,"Final Answer: 80
+
+Brief Explanation: The average score is calculated by adding the scores of the three tests and dividing by the number of tests. In this case, the sum of the scores is 70 + 80 + 90 = 240, and dividing by 3 gives an average of 80.",PASS,9.96
+5,Logic,No,"No.
+
+We cannot conclude that some cats can swim because the statement ""Some animals can swim"" does not specify that cats are among those animals.",PASS,6.6,"Final Answer: No
+
+Brief Explanation: We cannot conclude that some cats can swim because the statement ""some animals can swim"" does not specify that cats are among those animals.",PASS,6.51
+6,Ordering,John,John is the shortest.,PASS,3.81,"Final Answer: John
+
+Brief Explanation: Since Raj is taller than Amit, and Amit is taller than John, it can be inferred that John is the shortest.",PASS,6.44
+7,Word Problem,40,There are 30 passengers on the bus now.,FAIL,4.98,"Final Answer: 30
+
+Brief Explanation: The bus initially had 40 passengers, then 10 got off, leaving 30. After 15 more got on, the total became 45. However, 5 passengers got off, reducing the total to 30.",PASS,9.34
+8,Code Debugging,+=,"The issue is that the variable `total` is reassigned to the current number in each iteration, effectively losing the previous value. To fix this, you should add the current number to the total instead of replacing it:
+
+```python
+numbers = [1, 2, 3, 4, 5]
+
+total = 0
+
+for number in numbers:
+    total += number
+
+print(total)
+```",PASS,13.6,"Final Answer: The variable 'total' is reassigned to each number in the list, effectively losing the previous value.
+
+Brief Explanation: The variable 'total' is reassigned to each number in the list, effectively losing the previous value.",FAIL,9.43

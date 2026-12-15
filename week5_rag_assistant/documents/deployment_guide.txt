@@ -1,0 +1,23 @@
+
+MMS DEPLOYMENT GUIDE
+
+MMS deployments are managed using
+the CI/CD pipeline.
+
+The deployment pipeline contains
+environment-specific configuration.
+
+Database credentials are configured
+as pipeline environment variables.
+
+The application retrieves these values
+during runtime.
+
+Before production deployment:
+1. Validate changes in the test environment.
+2. Confirm application connectivity.
+3. Verify configuration variables.
+4. Obtain production deployment approval.
+
+Credentials must not be committed
+to the source code repository.
